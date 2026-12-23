@@ -198,48 +198,48 @@ Screenshots will be added here to demonstrate the application's interface and ma
 
 | Screenshot | Description |
 |---|---|
-|<img src="./screenshots/login.png" alt="Login Page" width="800"/> | Login page |
-| <img src="./screenshots/register.png.png" alt="Login Page" width="800"/> | User registration page |
+|<img src="./screenshots/login.png" alt="Login Page" width="400"/> | Login page |
+| <img src="./screenshots/register.png" alt="Register Page" width="400"/> | User registration page |
 
 ### 2. Admin Dashboard
 
 | Screenshot | Description |
 |---|---|
-| `admin-dashboard.png` | Admin dashboard |
-| `quiz-management.png` | Question bank management |
-| `create-quiz.png` | Create a new MCQ |
-| `edit-quiz.png` | Update an existing MCQ |
-| `quiz-filters.png` | Filter questions by subject, topic, and difficulty |
+| <img src="./screenshots/admin-dashboard.png" alt="Admin Dashboard" width="400"/> | Admin dashboard |
+| <img src="./screenshots/quiz-management.png" alt="Quiz Management" width="400"/> | Question bank management |
+| <img src="./screenshots/create-quiz.png" alt="Create Quiz" width="400"/>| Create a new MCQ |
+| <img src="./screenshots/edit-quiz.png" alt="Edit Quiz" width="400"/>| Update an existing MCQ |
+| <img src="./screenshots/quiz-filters.png" alt="Quiz Filters" width="400"/>| Filter questions by subject, topic, and difficulty |
 
 ### 3. Setter Dashboard
 
 | Screenshot | Description |
 |---|---|
-| `setter-dashboard.png` | Setter examination dashboard |
-| `create-exam.png` | Examination creation page |
-| `manual-exam.png` | Manual question selection |
-| `dynamic-exam.png` | Dynamic question selection |
-| `manage-participants.png` | Participant management |
-| `exam-results.png` | Examination results and rankings |
+| <img src="./screenshots/setter-dashboard.png" alt="Setter Dashboard" width="400"/>| Setter examination dashboard |
+| <img src="./screenshots/create-exam.png" alt="Create exam" width="400"/>| Examination creation page |
+| <img src="./screenshots/manual-exam.png" alt="Manual exam" width="400"/>| Manual question selection |
+| <img src="./screenshots/dynamic-exam.png" alt="Dynamic Exam" width="400"/>| Dynamic question selection |
+| <img src="./screenshots/manage-participants.png" alt="Manage Participants" width="400"/>| Participant management |
+| <img src="./screenshots/exam-results.png" alt="Exam result" width="400"/>| Examination results and rankings |
 
 ### 4. Participant Dashboard
 
 | Screenshot | Description |
 |---|---|
-| `participant-dashboard.png` | Available examinations |
-| `take-exam.png` | Examination interface |
-| `exam-timer.png` | Examination timer |
-| `self-exam.png` | Personal practice examination creation |
-| `my-attempts.png` | Previous examination attempts |
-| `participant-result.png` | Examination result page |
+| <img src="./screenshots/participant-dashboard.png" alt="Setter Dashboard" width="400"/>| Available examinations |
+| <img src="./screenshots/take-exam.png" alt="Setter Dashboard" width="400"/>| Examination interface |
+| <img src="./screenshots/exam-timer.png" alt="Setter Dashboard" width="400"/>| Examination timer |
+| <img src="./screenshots/self-exam.png" alt="Setter Dashboard" width="400"/>| Personal practice examination creation |
+| <img src="./screenshots/my-attempts.png" alt="Setter Dashboard" width="400"/>| Previous examination attempts |
+| <img src="./screenshots/participant-result.png" alt="Setter Dashboard" width="400"/>| Examination result page |
 
 ### 5. System Architecture
 
 | Image | Description |
 |---|---|
-| `system-architecture.png` | Overall frontend, backend, and database architecture |
-| `database-er-diagram.png` | Database entities and relationships |
-| `application-workflow.png` | Complete application workflow |
+| <img src="./screenshots/system-architecture.png" alt="System Architecture" width="400"/>| Overall frontend, backend, and database architecture |
+| <img src="./screenshots/database-er-diagram.png" alt="Database ER Design" width="400"/>| Database entities and relationships |
+| <img src="./screenshots/application-workflow.png" alt="Application work flow" width="400"/>| Complete application workflow |
 
 ---
 
