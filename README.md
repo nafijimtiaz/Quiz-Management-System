@@ -198,8 +198,8 @@ Screenshots will be added here to demonstrate the application's interface and ma
 
 | Screenshot | Description |
 |---|---|
-| `login.png` | Login page |
-| `register.png` | User registration page |
+|<img src="./screenshots/login.png" alt="Login Page" width="800"/> | Login page |
+| <img src="./screenshots/register.png.png" alt="Login Page" width="800"/> | User registration page |
 
 ### 2. Admin Dashboard
 
